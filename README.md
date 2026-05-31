@@ -2,7 +2,7 @@
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&labelColor=gray&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&labelColor=gray&logoColor=white)
-ze
+
 Docker image for the [Zellij] web server on Ubuntu.
 
 ## 📦 Requirements

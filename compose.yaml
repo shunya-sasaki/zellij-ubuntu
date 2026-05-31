@@ -1,0 +1,13 @@
+services:
+  zellij:
+    build:
+      context: .
+      args:
+        UBUNTU_VERSION: ${UBUNTU_VERSION:-latest}
+        ZELLIJ_VERSION: ${ZELLIJ_VERSION:-latest}
+    ports:
+      - "8082:8082"
+    volumes:
+      - ./data/zellij:/home/ubuntu/.local/share/zellij:rw
+      - ./config/zellij/config.kdl:/home/ubuntu/.config/zellij/config.kdl:ro
+      - ./config/zellij/layouts:/home/ubuntu/.config/zellij/layouts:ro

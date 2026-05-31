@@ -1,0 +1,35 @@
+zellij-ubuntu
+=============
+
+This Docker image bundles the following third-party software. Each component
+is distributed under its own license, the full text of which is referenced
+below.
+
+-------------------------------------------------------------------------------
+zellij
+-------------------------------------------------------------------------------
+Project:   https://github.com/zellij-org/zellij
+License:   MIT License
+Copyright: Copyright (c) 2020 Aram Drevekenin
+License text: https://github.com/zellij-org/zellij/blob/main/LICENSE.md
+
+-------------------------------------------------------------------------------
+mkcert
+-------------------------------------------------------------------------------
+Project:   https://github.com/FiloSottile/mkcert
+License:   BSD 3-Clause License
+Copyright: Copyright (c) 2018 The mkcert Authors
+License text: https://github.com/FiloSottile/mkcert/blob/master/LICENSE
+
+-------------------------------------------------------------------------------
+Ubuntu base image
+-------------------------------------------------------------------------------
+Project:   https://hub.docker.com/_/ubuntu
+Publisher: Canonical Ltd.
+License:   The Ubuntu base image contains software from many upstream sources,
+           each under its own license. Per-package copyright and license
+           information is included inside the image at
+           /usr/share/doc/<package>/copyright.
+References:
+  - https://ubuntu.com/legal/intellectual-property-policy
+  - https://www.ubuntu.com/licensing
